@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ใบเสนอราคา | เปงฮอง</title>
+  <link rel="stylesheet" href="../../static/css/app.css">
+<meta name="robots" content="noindex"><script>window.STATIC_DEMO=true;window.DEMO_ROOT="../../";</script><link rel="stylesheet" href="../../static/css/demo.css"></head>
+<body><div class="demo-bar"><span><strong>เว็บตัวอย่าง</strong> ข้อมูลและราคาเป็นข้อมูลสมมติ</span><nav><a href="../../index.html">มุมมองลูกค้า</a><a href="../../staff/index.html" aria-current="page">มุมมองพนักงาน</a></nav></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../staff/index.html">
+        <span class="seal" aria-hidden="true">炳豐</span>
+        <span><span class="brand-name">เปงฮอง</span><br><span class="brand-sub">ระบบหลังร้าน</span></span>
+      </a>
+      
+      <nav class="nav">
+        <a href="../../staff/index.html" class="">ค้นหาสินค้า</a>
+        <a href="../../staff/quotes/index.html" class="active">ใบเสนอราคา</a>
+        <a href="#admin">จัดการข้อมูล</a>
+      </nav>
+      
+      <div class="who">
+        <span>เจ้าของร้าน</span>
+        <form method="post" action="../../staff/logout/index.html"><input type="hidden" name="csrfmiddlewaretoken" value="o9vZIVWN78XI4yYutz9oIVJHv7SX79kcvZaI1mSjzxVoiNZ9YpNkTHcMhb008ykg"><button class="linkish">ออกจากระบบ</button></form>
+      </div>
+    </div>
+  </header>
+  <main>
+    
+    
+<div class="qhead">
+  <div><h1>ใบเสนอราคา</h1></div>
+  <a class="btn" href="../../staff/quotes/new/index.html">สร้างใบเสนอราคา</a>
+</div>
+<nav class="chips">
+  <a class="chip on" href="../../staff/quotes/index.html">ทั้งหมด</a>
+  
+  <a class="chip " href="?status=draft">ร่าง</a>
+  
+  <a class="chip " href="?status=sent">ส่งให้ลูกค้าแล้ว</a>
+  
+  <a class="chip " href="?status=sold">ขายแล้ว</a>
+  
+  <a class="chip " href="?status=cancelled">ยกเลิก</a>
+  
+</nav>
+<div class="table-wrap">
+  <table class="data qlist">
+    <thead><tr><th>เลขที่</th><th>วันที่</th><th>ลูกค้า</th><th class="num">ยอดสุทธิ</th><th>สถานะ</th></tr></thead>
+    <tbody>
+    
+      <tr data-status="draft">
+        <td class="c-num"><a class="pname" href="../../staff/quotes/1/index.html">QT2612-0001</a></td>
+        <td class="muted c-date">15 ธ.ค. 69</td>
+        <td class="c-cust">ช่างสมชาย (ตัวอย่าง)</td>
+        <td class="num price c-total">9,220.00</td>
+        <td class="c-status"><span class="pill draft">ร่าง</span></td>
+      </tr>
+    
+    </tbody>
+  </table>
+</div>
+
+  </main>
+  <script src="../../static/js/app.js"></script>
+<script src="../../static/js/demo.js"></script></body>
+</html>

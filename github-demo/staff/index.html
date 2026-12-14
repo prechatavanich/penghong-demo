@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ค้นหาสินค้า | เปงฮอง</title>
+  <link rel="stylesheet" href="../static/css/app.css">
+<meta name="robots" content="noindex"><script>window.STATIC_DEMO=true;window.DEMO_ROOT="../";</script><link rel="stylesheet" href="../static/css/demo.css"></head>
+<body><div class="demo-bar"><span><strong>เว็บตัวอย่าง</strong> ข้อมูลและราคาเป็นข้อมูลสมมติ</span><nav><a href="../index.html">มุมมองลูกค้า</a><a href="../staff/index.html" aria-current="page">มุมมองพนักงาน</a></nav></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../staff/index.html">
+        <span class="seal" aria-hidden="true">炳豐</span>
+        <span><span class="brand-name">เปงฮอง</span><br><span class="brand-sub">ระบบหลังร้าน</span></span>
+      </a>
+      
+      <nav class="nav">
+        <a href="../staff/index.html" class="active">ค้นหาสินค้า</a>
+        <a href="../staff/quotes/index.html" class="">ใบเสนอราคา</a>
+        <a href="#admin">จัดการข้อมูล</a>
+      </nav>
+      
+      <div class="who">
+        <span>เจ้าของร้าน</span>
+        <form method="post" action="../staff/logout/index.html"><input type="hidden" name="csrfmiddlewaretoken" value="zxG7Vi3sHaENY46XdRsvw2GcC1Jikp4JGnlQeJZY9zCtcj7CIH6rHO9ho5RllO4N"><button class="linkish">ออกจากระบบ</button></form>
+      </div>
+    </div>
+  </header>
+  <main>
+    
+    
+<div class="search-head">
+  <form class="search-box" method="get" action="../staff/index.html" role="search">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" name="q" type="search" value="" autocomplete="off" autofocus
+           placeholder="พิมพ์รหัส ชื่อสินค้า รุ่น หรือแบรนด์" aria-label="ค้นหาสินค้า">
+    
+  </form>
+  <div class="status-strip">
+    
+    <a class="flag warn" href="#low">ใกล้หมด <b>1</b> รายการ</a>
+    
+    <a class="flag" href="../staff/quotes/index.html">ใบเสนอราคาค้างอยู่ <b>1</b> ใบ</a>
+  </div>
+</div>
+
+<nav class="chips" aria-label="หมวดสินค้า">
+  <a class="chip on" data-cat="" href="?">ทั้งหมด</a>
+  
+  <a class="chip " data-cat="1" href="?cat=1">โถสุขภัณฑ์</a>
+  
+  <a class="chip " data-cat="2" href="?cat=2">อ่างล้างหน้า</a>
+  
+  <a class="chip " data-cat="3" href="?cat=3">ก๊อกน้ำ</a>
+  
+  <a class="chip " data-cat="4" href="?cat=4">ฝักบัว</a>
+  
+  <a class="chip " data-cat="5" href="?cat=5">อะไหล่ / อุปกรณ์</a>
+  
+</nav>
+
+<div id="results">
+<div class="table-wrap">
+  <table class="data results">
+    <thead>
+      <tr>
+        <th>รหัส</th><th>สินค้า</th>
+        <th class="num">ราคาปลีก</th><th class="num">ราคาช่าง</th>
+        <th class="num">คงเหลือ</th><th class="hide-sm">ที่วาง</th><th></th>
+      </tr>
+    </thead>
+    <tbody>
+    
+      <tr data-cat="1" data-text="PH-0001 สุขภัณฑ์ชิ้นเดียว ระบบกดบน COTTO DEMO-C101 8850000000011">
+        <td class="sku c-sku">PH-0001</td>
+        <td class="c-name">
+          <div class="pcell">
+            <a class="thumb" href="../staff/products/1/index.html" tabindex="-1" aria-hidden="true"><img src="../media/products/PH-0001.webp" alt="" loading="lazy" width="56" height="56"></a>
+            <div>
+              <a class="pname" href="../staff/products/1/index.html">สุขภัณฑ์ชิ้นเดียว ระบบกดบน</a>
+              <div class="pmeta">COTTO รุ่น DEMO-C101, ขาว</div>
+            </div>
+          </div>
+        </td>
+        <td class="num price c-retail">5,990.00</td>
+        <td class="num price c-contr">5,490.00</td>
+        <td class="num c-stock">
+          <span class="stock ">6</span>
+          <span class="muted small">ชุด</span>
+          
+        </td>
+        <td class="hide-sm muted c-shelf">A-01</td>
+        <td class="num c-act"><a class="btn ghost sm" href="../staff/quotes/new/index.html?product=1">ออกใบเสนอราคา</a></td>
+      </tr>
+    
+      <tr data-cat="2" data-text="PH-0002 อ่างล้างหน้าแบบวางบนเคาน์เตอร์ ทรงรี American Standard DEMO-L220 8850000000028">
+        <td class="sku c-sku">PH-0002</td>
+        <td class="c-name">
+          <div class="pcell">
+            <a class="thumb" href="../staff/products/2/index.html" tabindex="-1" aria-hidden="true"><img src="../media/products/PH-0002.webp" alt="" loading="lazy" width="56" height="56"></a>
+            <div>
+              <a class="pname" href="../staff/products/2/index.html">อ่างล้างหน้าแบบวางบนเคาน์เตอร์ ทรงรี</a>
+              <div class="pmeta">American Standard รุ่น DEMO-L220, ขาว</div>
+            </div>
+          </div>
+        </td>
+        <td class="num price c-retail">2,390.00</td>
+        <td class="num price c-contr">2,150.00</td>
+        <td class="num c-stock">
+          <span class="stock low">2</span>
+          <span class="muted small">ใบ</span>
+          <span class="tag low">ใกล้หมด</span>
+        </td>
+        <td class="hide-sm muted c-shelf">B-03</td>
+        <td class="num c-act"><a class="btn ghost sm" href="../staff/quotes/new/index.html?product=2">ออกใบเสนอราคา</a></td>
+      </tr>
+    
+      <tr data-cat="3" data-text="PH-0003 ก๊อกเดี่ยวอ่างล้างหน้า ก้านโยก KARAT DEMO-F305 8850000000035">
+        <td class="sku c-sku">PH-0003</td>
+        <td class="c-name">
+          <div class="pcell">
+            <a class="thumb" href="../staff/products/3/index.html" tabindex="-1" aria-hidden="true"><img src="../media/products/PH-0003.webp" alt="" loading="lazy" width="56" height="56"></a>
+            <div>
+              <a class="pname" href="../staff/products/3/index.html">ก๊อกเดี่ยวอ่างล้างหน้า ก้านโยก</a>
+              <div class="pmeta">KARAT รุ่น DEMO-F305, โครเมียม</div>
+            </div>
+          </div>
+        </td>
+        <td class="num price c-retail">890.00</td>
+        <td class="num price c-contr">790.00</td>
+        <td class="num c-stock">
+          <span class="stock ">15</span>
+          <span class="muted small">ตัว</span>
+          
+        </td>
+        <td class="hide-sm muted c-shelf">C-12</td>
+        <td class="num c-act"><a class="btn ghost sm" href="../staff/quotes/new/index.html?product=3">ออกใบเสนอราคา</a></td>
+      </tr>
+    
+    </tbody>
+  </table>
+</div>
+</div>
+
+
+<section id="low" class="panel" style="margin-top:28px">
+  <h2>ของใกล้หมด ควรสั่งเพิ่ม</h2>
+  <table class="data">
+    <thead><tr><th>รหัส</th><th>สินค้า</th><th class="num">คงเหลือ</th><th class="num">จุดสั่งซื้อ</th></tr></thead>
+    <tbody>
+    
+      <tr>
+        <td class="sku">PH-0002</td>
+        <td><a class="pname" href="../staff/products/2/index.html">อ่างล้างหน้าแบบวางบนเคาน์เตอร์ ทรงรี</a> <span class="pmeta">American Standard</span></td>
+        <td class="num stock low">2</td>
+        <td class="num muted">3</td>
+      </tr>
+    
+    </tbody>
+  </table>
+</section>
+
+
+  </main>
+  <script src="../static/js/app.js"></script>
+<script src="../static/js/demo.js"></script></body>
+</html>

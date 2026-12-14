@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สร้างใบเสนอราคา | เปงฮอง</title>
+  <link rel="stylesheet" href="../../../static/css/app.css">
+<meta name="robots" content="noindex"><script>window.STATIC_DEMO=true;window.DEMO_ROOT="../../../";</script><link rel="stylesheet" href="../../../static/css/demo.css"></head>
+<body><div class="demo-bar"><span><strong>เว็บตัวอย่าง</strong> ข้อมูลและราคาเป็นข้อมูลสมมติ</span><nav><a href="../../../index.html">มุมมองลูกค้า</a><a href="../../../staff/index.html" aria-current="page">มุมมองพนักงาน</a></nav></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../../staff/index.html">
+        <span class="seal" aria-hidden="true">炳豐</span>
+        <span><span class="brand-name">เปงฮอง</span><br><span class="brand-sub">ระบบหลังร้าน</span></span>
+      </a>
+      
+      <nav class="nav">
+        <a href="../../../staff/index.html" class="">ค้นหาสินค้า</a>
+        <a href="../../../staff/quotes/index.html" class="active">ใบเสนอราคา</a>
+        <a href="#admin">จัดการข้อมูล</a>
+      </nav>
+      
+      <div class="who">
+        <span>เจ้าของร้าน</span>
+        <form method="post" action="../../../staff/logout/index.html"><input type="hidden" name="csrfmiddlewaretoken" value="MM7BMPgKRRdmT6bbgIUQgQCoGX49pXy3TCMk5gcgjgb27lcQLyyMrC5ts1ccqmy7"><button class="linkish">ออกจากระบบ</button></form>
+      </div>
+    </div>
+  </header>
+  <main>
+    
+    
+<a class="back" href="../../../staff/quotes/index.html">กลับไปรายการใบเสนอราคา</a>
+<h1>สร้างใบเสนอราคา</h1>
+<p class="lede">เลือกลูกค้าก่อน ราคาในใบจะใช้ตามประเภทลูกค้า (ปลีก หรือ ช่าง)</p>
+<form method="post" class="panel" style="max-width:560px">
+  <input type="hidden" name="csrfmiddlewaretoken" value="MM7BMPgKRRdmT6bbgIUQgQCoGX49pXy3TCMk5gcgjgb27lcQLyyMrC5ts1ccqmy7">
+  
+  <div class="field"><label for="id_customer">ลูกค้าเดิม</label><select name="customer" id="id_customer">
+  <option value="" selected>— เลือกลูกค้า —</option>
+
+  <option value="2">ช่างสมชาย (ตัวอย่าง)</option>
+
+  <option value="1">ลูกค้าหน้าร้าน</option>
+
+</select></div>
+  <p class="muted small" style="margin:4px 0 14px">ถ้ายังไม่มีในระบบ กรอกด้านล่างนี้แทน</p>
+  <div class="field"><label for="id_new_name">หรือพิมพ์ชื่อลูกค้าใหม่</label><input type="text" name="new_name" maxlength="150" id="id_new_name"></div>
+  <div class="inline-form" style="grid-template-columns:1fr 1fr">
+    <div class="field"><label for="id_new_phone">โทร</label><input type="text" name="new_phone" maxlength="30" id="id_new_phone"></div>
+    <div class="field"><label for="id_new_kind">ประเภท</label><select name="new_kind" id="id_new_kind">
+  <option value="retail" selected>ลูกค้าปลีก</option>
+
+  <option value="contractor">ช่าง / ผู้รับเหมา</option>
+
+</select></div>
+  </div>
+  <div style="margin-top:18px"><button class="btn">สร้างใบเสนอราคา</button></div>
+</form>
+
+  </main>
+  <script src="../../../static/js/app.js"></script>
+<script src="../../../static/js/demo.js"></script></body>
+</html>

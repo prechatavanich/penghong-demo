@@ -1,0 +1,134 @@
+@font-face { font-family: "Plex Thai"; src: url("../fonts/ibm-plex-sans-thai-thai-400-normal.woff2") format("woff2"); font-weight: 400; unicode-range: U+0E01-0E5B, U+200C-200D, U+25CC; }
+@font-face { font-family: "Plex Thai"; src: url("../fonts/ibm-plex-sans-thai-thai-500-normal.woff2") format("woff2"); font-weight: 500; unicode-range: U+0E01-0E5B, U+200C-200D, U+25CC; }
+@font-face { font-family: "Plex Thai"; src: url("../fonts/ibm-plex-sans-thai-thai-600-normal.woff2") format("woff2"); font-weight: 600; unicode-range: U+0E01-0E5B, U+200C-200D, U+25CC; }
+@font-face { font-family: "Plex Thai"; src: url("../fonts/ibm-plex-sans-thai-latin-400-normal.woff2") format("woff2"); font-weight: 400; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2212; }
+@font-face { font-family: "Plex Thai"; src: url("../fonts/ibm-plex-sans-thai-latin-500-normal.woff2") format("woff2"); font-weight: 500; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2212; }
+@font-face { font-family: "Plex Thai"; src: url("../fonts/ibm-plex-sans-thai-latin-600-normal.woff2") format("woff2"); font-weight: 600; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2212; }
+
+/* หน้าเว็บลูกค้า: โทนกระเบื้องเคลือบขาว-คราม เส้นแบ่งสินค้าเหมือนร่องยาแนวกระเบื้อง */
+:root {
+  --porcelain: #f6f8f9;
+  --paper: #ffffff;
+  --ink: #16202b;
+  --muted: #5a6674;
+  --grout: #d9e0e6;
+  --cobalt: #1f3c88;
+  --cobalt-deep: #152b63;
+  --seal: #b1261d;
+  --jade: #1d6f55;
+  --line-green: #06c755;
+  --font: "Plex Thai", "Leelawadee UI", "Tahoma", sans-serif;
+  --han: "DFKai-SB", "BiauKai", "KaiTi", "STKaiti", "Microsoft JhengHei", "Noto Serif CJK TC", serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--porcelain); line-height: 1.6; }
+a { color: var(--cobalt); }
+:focus-visible { outline: 3px solid #f2c94c; outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ป้ายหน้าร้าน */
+.sign { background: var(--cobalt-deep); color: #fff; }
+.sign-inner { max-width: 1180px; margin: 0 auto; padding: 22px 24px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.sign-brand { display: flex; align-items: center; gap: 18px; color: #fff; text-decoration: none; flex: 1; min-width: 260px; }
+.sign-seal {
+  flex: none; width: 76px; height: 76px; background: var(--seal); color: #fff; border-radius: 5px;
+  display: grid; place-items: center; writing-mode: vertical-rl;
+  font-family: var(--han); font-size: 31px; line-height: 1.02; letter-spacing: 2px;
+  box-shadow: inset 0 0 0 3px var(--seal), inset 0 0 0 5px #f3d3cf;
+}
+.sign-name { display: block; font-size: 40px; font-weight: 600; line-height: 1.05; letter-spacing: .5px; }
+.sign-tag { display: block; font-size: 16px; color: #c9d4ee; margin-top: 4px; }
+.sign-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.pill { display: inline-block; padding: 9px 16px; border-radius: 999px; border: 1.5px solid #8fa3d6; color: #fff; text-decoration: none; font-weight: 500; white-space: nowrap; }
+.pill:hover { background: rgba(255,255,255,.1); }
+.pill.line { background: var(--line-green); border-color: var(--line-green); color: #fff; }
+.strip { background: #e8edf8; border-bottom: 1px solid var(--grout); font-size: 14px; color: var(--cobalt-deep); }
+.strip-inner { max-width: 1180px; margin: 0 auto; padding: 8px 24px; display: flex; gap: 2px 20px; flex-wrap: wrap; }
+
+.wrap { max-width: 1180px; margin: 0 auto; padding: 28px 24px 56px; }
+
+/* ค้นหา */
+.find { display: flex; gap: 8px; max-width: 720px; }
+.find input { flex: 1; min-width: 0; font: inherit; font-size: 18px; padding: 12px 16px; border: 2px solid var(--grout); border-radius: 8px; background: #fff; }
+.find input:focus { border-color: var(--cobalt); outline: none; box-shadow: 0 0 0 3px #c9d4ee; }
+.find-btn { font: inherit; font-weight: 600; padding: 0 22px; border: 0; border-radius: 8px; background: var(--cobalt); color: #fff; cursor: pointer; }
+.cats { display: flex; gap: 6px; flex-wrap: wrap; margin: 16px 0 24px; }
+.cats a { padding: 6px 14px; border-radius: 999px; background: #fff; border: 1px solid var(--grout); color: var(--ink); text-decoration: none; font-size: 15px; }
+.cats a.on { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
+
+/* สินค้าเรียงเหมือนแผ่นกระเบื้อง */
+.tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1px; padding: 1px; }
+.tile { background: var(--paper); box-shadow: 0 0 0 1px var(--grout); }
+.tile a { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
+.tile-img { display: block; aspect-ratio: 1; background: #eef2f4; overflow: hidden; }
+.tile-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s ease; }
+.tile a:hover .tile-img img { transform: scale(1.03); }
+.tile a:hover .tile-name { color: var(--cobalt); text-decoration: underline; }
+.tile-body { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px 16px; flex: 1; }
+.tile-name { font-weight: 500; font-size: 16px; line-height: 1.45; }
+.tile-meta { font-size: 13px; color: var(--muted); }
+.tile-foot { margin-top: auto; padding-top: 10px; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.price { font-size: 21px; font-weight: 600; color: var(--cobalt-deep); }
+.price small, .item-price small { font-size: 14px; font-weight: 400; color: var(--muted); }
+.noimg { display: grid; place-items: center; height: 100%; color: var(--muted); font-size: 14px; }
+.avail { font-size: 13px; font-weight: 500; white-space: nowrap; }
+.avail::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+.avail.in { color: var(--jade); } .avail.in::before { background: var(--jade); }
+.avail.out { color: #8a5a00; } .avail.out::before { background: #d99a00; }
+.none { background: #fff; border: 1px solid var(--grout); padding: 32px; }
+.none p:first-child { font-size: 18px; font-weight: 500; margin-top: 0; }
+
+/* หน้าสินค้า */
+.back { display: inline-block; margin-bottom: 18px; font-size: 15px; }
+.back::before { content: "‹ "; }
+.item { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+.item-img { aspect-ratio: 1; background: #eef2f4; border: 1px solid var(--grout); }
+.item-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.item-brand { margin: 0; color: var(--muted); font-size: 15px; }
+.item h1 { font-size: 30px; line-height: 1.3; margin: 2px 0 14px; font-weight: 600; }
+.item-price { font-size: 36px; font-weight: 600; color: var(--cobalt-deep); margin: 0; line-height: 1.2; }
+.item-vat { margin: 2px 0 14px; color: var(--muted); font-size: 14px; }
+.avail.big { font-size: 16px; margin: 0 0 22px; }
+.item-cta { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn-primary, .btn-line { display: inline-block; padding: 13px 22px; border-radius: 8px; font-weight: 600; text-decoration: none; font-size: 17px; }
+.btn-primary { background: var(--cobalt); color: #fff; }
+.btn-primary:hover { background: var(--cobalt-deep); }
+.btn-line { background: var(--line-green); color: #fff; }
+.item-tip { font-size: 14px; color: var(--muted); margin: 12px 0 24px; }
+.specs { display: grid; grid-template-columns: 110px 1fr; margin: 0; border-top: 1px solid var(--grout); }
+.specs dt, .specs dd { margin: 0; padding: 10px 0; border-bottom: 1px solid var(--grout); }
+.specs dt { color: var(--muted); }
+.more { margin-top: 48px; }
+.more h2 { font-size: 20px; font-weight: 600; }
+
+/* ส่วนท้าย */
+.foot { background: #fff; border-top: 1px solid var(--grout); }
+.foot-inner { max-width: 1180px; margin: 0 auto; padding: 32px 24px 8px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.foot h2 { font-size: 16px; margin: 0 0 6px; }
+.foot p { margin: 0; color: var(--muted); font-size: 15px; }
+
+.foot .foot-note { max-width: 1180px; margin: 0 auto; padding: 16px 24px 28px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.staff-link { color: var(--muted); }
+
+@media (max-width: 760px) {
+  .sign-inner { padding: 16px; gap: 14px; }
+  .sign-seal { width: 58px; height: 58px; font-size: 24px; }
+  .sign-name { font-size: 30px; }
+  .sign-tag { font-size: 14px; }
+  .sign-actions { width: 100%; }
+  .sign-actions .pill { flex: 1; text-align: center; }
+  .strip-inner { padding: 8px 16px; }
+  .wrap { padding: 20px 16px 40px; }
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tile-body { padding: 10px 12px 12px; }
+  .tile-name { font-size: 15px; }
+  .tile-foot { flex-direction: column; align-items: flex-start; gap: 0; }
+  .price { font-size: 18px; }
+  .item { grid-template-columns: 1fr; gap: 20px; }
+  .item h1 { font-size: 24px; }
+  .item-price { font-size: 30px; }
+  .item-cta a { flex: 1; text-align: center; }
+  .foot-inner { grid-template-columns: 1fr; gap: 18px; padding: 24px 16px 4px; }
+  .foot .foot-note { padding: 14px 16px 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .tile-img img { transition: none; } }
